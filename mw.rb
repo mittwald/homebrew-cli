@@ -1,15 +1,15 @@
 class Mw < Formula
   desc "The mittwald command-line tool"
   homepage "https://github.com/mittwald/cli"
-  url "https://mittwald-cli.s3.eu-central-1.amazonaws.com/versions/1.31.4/79fc34d/mw-v1.31.4-79fc34d-darwin-x64.tar.xz"
-  sha256 "8e3b4e6af5fd25b6eb56ca83ea4abaf084da7923c9f3053fd423426c50c20038"
-  version "1.31.4"
+  url "https://mittwald-cli.s3.eu-central-1.amazonaws.com/versions/1.32.0/613919e/mw-v1.32.0-613919e-darwin-x64.tar.xz"
+  sha256 "4bba74ca12a358db8f35a93ad1b312c0ba5b32bf34228f8cd3b5faa501cce39b"
+  version "1.32.0"
   version_scheme 1
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://mittwald-cli.s3.eu-central-1.amazonaws.com/versions/1.31.4/79fc34d/mw-v1.31.4-79fc34d-darwin-arm64.tar.xz"
-      sha256 "716d3fae753d223368cd10f8abcc6bdfc3d023baee3638aec8ee2b1088be2b9d"
+      url "https://mittwald-cli.s3.eu-central-1.amazonaws.com/versions/1.32.0/613919e/mw-v1.32.0-613919e-darwin-arm64.tar.xz"
+      sha256 "de5763d8360f556b56b6c05882cd7ff6e0202bbd5983c9f1383796a2784719f0"
     end
   end
 
